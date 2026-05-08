@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Stilində Linklər</title>
+    <style>
+        body {
+            font-family: arial, sans-serif;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+        }
+
+        .search-result {
+            max-width: 600px;
+            line-height: 1.3;
+        }
+
+        /* 1. Ziyarət olunmamış link (Google Göyü) */
+        .google-link:link {
+            color: #1a0dab;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        /* 2. Ziyarət edilmiş link (Google Bənövşəyisi) */
+        .google-link:visited {
+            color: #609;
+        }
+
+        /* 3. Üzərinə gəldikdə (Hover) */
+        .google-link:hover {
+            text-decoration: underline;
+        }
+
+        /* 4. Klik edildiyi an (Aktiv vəziyyət) */
+        .google-link:active {
+            color: #d93025; /* Klik anında qırmızımtıl rəng */
+        }
+        
+
+        .display-url {
+            color: #202124;
+            font-size: 14px;
+            padding-bottom: 4px;
+            display: block;
+        }
+
+        .description {
+            color: #4d5156;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .result-container {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="search-result">
+        <!-- Birinci Nəticə -->
+        <div class="result-container">
+            <span class="display-url">https://www.sosialsebekeler.org</span>
+            <a href="esasseife.html" class="google-link" target="_blank">
+                Sosial Sebekeler
+            </a>
+            <p class="description">
+                Vikipediya hər kəsin redaktə edə biləcəyi, çoxdilli, pulsuz onlayn ensiklopediyadır. Dünyanın ən böyük məlumat bazalarından biridir.
+            </p>
+        </div>
+
+        <!-- İkinci Nəticə -->
+        <div class="result-container">
+            <span class="display-url">https://www.youtube.com</span>
+            <a href="https://www.youtube.com" class="google-link" target="_blank">
+                YouTube: Videoları İzləyin və Paylaşın
+            </a>
+            <p class="description">
+                Dünyanın ən populyar video platforması. Burada musiqi, təhsil və əyləncə videolarına baxa bilərsiniz.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
